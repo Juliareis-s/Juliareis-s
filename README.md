@@ -25,6 +25,7 @@
 ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
 ![React Native](https://img.shields.io/badge/-React%20Native-333333?style=flat&logo=react)
 ![Python](https://img.shields.io/badge/-PYTHON-333333?style=flat&logo=PYTHON)
+![Swift](https://img.shields.io/badge/-Swift-333333?style=flat&logo=Swift)
 
 </p>
 
@@ -37,6 +38,7 @@
 ![Photoshop](https://img.shields.io/badge/-Photoshop-333333?style=flat&logo=photoshop-ide&logoColor=2C2255)
 ![Illustrator](https://img.shields.io/badge/-Illustrator-333333?style=flat&logo=illustrator-ide&logoColor=2C2255)
 ![Figma](https://img.shields.io/badge/-Figma-333333?style=flat&logo=figma&logoColor=007ACC)
+![XCode](https://img.shields.io/badge/-Xcode-333333?style=flat&logo=xcode&logoColor=007ACC)
 ![Trello](https://img.shields.io/badge/-Trello-333333?style=flat&logo=trello&logoColor=007ACC)
 
 </p>
