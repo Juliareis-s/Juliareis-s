@@ -2,16 +2,9 @@
 
 <img src="https://img.shields.io/static/v1?label=Overview&message=Juliareis-s&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Static GitHub">
 
-<img src="https://cdn.picrew.me/shareImg/org/202406/606067_SQZCZJWw.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 
- <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=iuricode&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-        alt="Github Stats"
-      />
-    </td>
+
 <p align="left">
   🦄 Linguagens: 
 
